@@ -1,0 +1,40 @@
+{
+  "F(thin at b_lo)": [
+    -4.102643034083137e-17,
+    -4.102643034083137e-17
+  ],
+  "F(thin at b_hi)": [
+    1.5646402718256448e-17,
+    1.5646402718256448e-17
+  ],
+  "min_lower_bound_Fprime_on_[0.25,0.45]": 0.011723358700422976,
+  "b2_enclosure": [
+    0.32945473850303686,
+    0.32945473850303697
+  ],
+  "a_enclosure": [
+    0.07887729270592293,
+    0.07887729270592343
+  ],
+  "c_star_enclosure": [
+    0.3823455333667023,
+    0.38234553336670307
+  ],
+  "c_star_enclosure_width": 7.771561172376096e-16,
+  "partB_c_test": 0.38234,
+  "partB_alpha_interval": [
+    0.035606980437448,
+    0.035606980437449
+  ],
+  "partB_domain_b": [
+    0.005,
+    0.38234
+  ],
+  "partB_boxes_evaluated": 44311,
+  "partB_certified_length_fraction": 1.0000000000000033,
+  "partB_min_certified_G_lower_bound": 4.472708697641421e-10,
+  "partB_unresolved_boxes": [],
+  "partB_unresolved_count": 0,
+  "partB_leftover_unprocessed": [],
+  "partB_NOT_certified": "b in [0, 0.005) strip (tangential b->0 limit) and any unresolved/leftover boxes above"
+}

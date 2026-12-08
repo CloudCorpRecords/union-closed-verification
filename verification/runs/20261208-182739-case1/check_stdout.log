@@ -1,0 +1,20 @@
+== STRIP: runs/20261208-182739-strip
+PASS strip B2 float bracket > 0  [0.597400634746892]
+PASS strip B2 reported lo <= float bracket  [(0.5973969555501352, 0.597400634746892)]
+PASS strip B1 float bracket > 0  [21.36331755310414]
+PASS strip B1 reported lo <= float bracket  [(21.36330563976424, 21.36331755310414)]
+PASS strip tail_certified flag
+PASS strip interval fraction == 1, no unresolved/leftover
+PASS spot (0,b1]: a* - amax > 0 (float)  [0.3801995664471864]
+PASS spot (0,b1]: G(amax,b) > 0 (float)  [3.0464584542548745e-08]
+PASS spot [b1,0.005]: grid min G(a,b) > -1e-9 (float)  [1.9194585331174798e-05]
+== CASE1: runs/20261208-182739-case1
+PASS G_pt (50-digit) inside reported enclosure  [(0.000875725752526755, 0.000875725752525791, 0.00087572575252775)]
+PASS corner K: reported >= float K - 1e-9  [(4.1000355762685174, 4.1000355762685174)]
+PASS corner lower bound > 0 and <= float bound + 1e-9  [(0.00044932205259386513, 0.0004493220525948292)]
+PASS case1 area accounting sums to 1 (1e-6)  [1.0000000000000095]
+PASS case1 fully certified flag + no unresolved/leftover
+PASS direct vs quadratic G agree (float, 1e-9)  [6.071532165918825e-16]
+PASS spot: 2000 random G(u,v) > 0 (float)  [0.0008787502173854822]
+PASS spot: 500 near-corner G > 0 (float)  [0.0008757257541676111]
+OVERALL: PASS

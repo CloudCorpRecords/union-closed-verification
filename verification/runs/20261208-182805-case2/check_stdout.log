@@ -1,0 +1,19 @@
+== CASE2: runs/20261208-182805-case2
+PASS corner float gamma-kappa min > 0  [0.06155584164050616]
+PASS corner float Theta min > 0  [0.07284011987001554]
+PASS reported gamma-kappa lo <= float min + 1e-9  [(0.06003894037061659, 0.06155584164050616)]
+PASS reported Theta lo <= float min + 1e-9  [(0.07164906687908482, 0.07284011987001554)]
+PASS corner float s_brace min > 0 and reported lo <= it + 1e-9  [(0.38509743735636476, 0.40452610247311377)]
+PASS corner float t_brace min > 0 and reported lo <= it + 1e-9  [(0.30000891480394914, 0.31516085820829565)]
+PASS corner_certified flag
+PASS 50-digit: G >= s*s_brace_lo + t*t_brace_lo in corner box  [2.617919708283198e-05]
+PASS G(0,0) == 0 exactly (50-digit)
+PASS direct vs quadratic G agree (float, 1e-9)  [2.6922908347160046e-15]
+PASS diagonal identity G(s,s) = G_atomic(amax(s), s) (1e-9)  [2.7525724755061987e-15]
+PASS spot: 3000 random G(s,t) > 0 (float)  [8.679493203822553e-06]
+PASS 50-digit G at diagonal min in (7e-6, 8.5e-6)  [7.595485437199518e-06]
+PASS 50-digit: 40 near-diagonal G > 0  [7.91902337413054e-06]
+PASS case2 area accounting sums to 1 (1e-6)  [1.000000000000044]
+PASS case2 fully certified flag + no unresolved/leftover
+PASS min certified subdivision lower bound > 0  [5.977812891529985e-08]
+OVERALL: PASS

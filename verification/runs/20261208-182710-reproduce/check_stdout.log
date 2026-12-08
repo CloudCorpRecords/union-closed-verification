@@ -1,0 +1,15 @@
+PASS independent float b2 in (0.3294547, 0.3294548) b2=0.329454738503037
+PASS independent float c* in (0.38234553336670, 0.38234553336671) c=0.382345533366703
+PASS artifact c* agrees with independent float to 2e-12 0.382345533366702721145993009126
+PASS artifact b2 agrees to 2e-12 
+PASS artifact a* agrees to 2e-12 
+PASS artifact E_iid-E_h ~ 0 8.2257e-47
+PASS artifact E_maxent-E_h ~ 0 0.0
+PASS alpha tangency: artifact alpha vs finite-difference alpha < 1e-6 artifact=0.03560698043744812, fd=0.03560698048516139
+PASS g1(b2), g2(b2) ~ 0 in float g1=-1.11e-16 g2=-1.11e-16
+PASS scan atomic min_G >= -1e-9 5.867003882720212e-09
+PASS scan atomic argmin near (0.3295, 0.0789) [0.32931143151021625, 0.07907411032203143]
+PASS scan p=r min_G > 0 (strict regime) 0.0008677140563199126
+PASS scan Q1t (s>=0.05) min_G >= -1e-9 1.5486488647020735e-08
+PASS seeded random spot check: min G over 5000 atomic points >= -1e-9 worst=6.082e-05 seed=20261128
+OVERALL: PASS

@@ -1,0 +1,31 @@
+{
+  "corner": {
+    "s": 0.00010400000000000001,
+    "G_pt_enclosure": [
+      0.000875725752525791,
+      0.00087572575252775
+    ],
+    "L1_max_abs_hprime_near_c": 0.6925921392631678,
+    "L2_max_abs_hprime_near_2c-c2": 0.698974767015046,
+    "K_lipschitz": 4.1000355762685174,
+    "corner_lower_bound": 0.00044932205259386513,
+    "corner_certified": true,
+    "s_corner_subdivision": 0.0001
+  },
+  "subdivision": {
+    "domain": "u in [0, c], v in [c, 0.5], c = 0.38234",
+    "total_area": 0.044986124399999994,
+    "boxes_evaluated": 7406,
+    "certified_area_fraction_excluding_corner": 0.9999997718259788,
+    "corner_area_fraction": 2.2817403078095447e-07,
+    "corner_area_expected": 2.4042969124942006e-07,
+    "unresolved_count": 0,
+    "unresolved_area_fraction": 0.0,
+    "unresolved_boxes": [],
+    "leftover_unprocessed_count": 0,
+    "leftover_area_fraction": 0.0,
+    "min_certified_G_lower_bound_subdivision": 4.1358683724576296e-07,
+    "fully_certified": true
+  },
+  "case1_fully_certified": true
+}

@@ -1,0 +1,44 @@
+{
+  "strip_interval_part": {
+    "domain_b": [
+      1e-05,
+      0.005
+    ],
+    "boxes_evaluated": 173,
+    "certified_length_fraction": 1.0,
+    "min_certified_G_lower_bound": 8.19634852030334e-08,
+    "unresolved_count": 0,
+    "unresolved_boxes": [],
+    "leftover_unprocessed_count": 0,
+    "leftover_unprocessed": [],
+    "label": "INTERVAL (product-box enclosure, Cambie Sec. 3.3 reduction)"
+  },
+  "strip_analytic_tail": {
+    "b1": 1e-05,
+    "L_at_b1": [
+      16.60964047443681,
+      16.60964047443681
+    ],
+    "B2_P_interval": [
+      0.1349275625439679,
+      0.1349275625439679
+    ],
+    "B2_bracket_interval": [
+      0.5973969555501352,
+      0.5973969555501352
+    ],
+    "B2_certified": true,
+    "B1_P_interval": [
+      1.5250839782619636,
+      1.5250839782619636
+    ],
+    "B1_bracket_interval": [
+      21.36330563976424,
+      21.36330563976424
+    ],
+    "B1_certified": true,
+    "tail_certified": true,
+    "label": "ANALYTIC TAIL (elementary h bounds + interval-evaluated brackets)"
+  },
+  "strip_fully_certified": true
+}

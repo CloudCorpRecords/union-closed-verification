@@ -1,0 +1,67 @@
+{
+  "corner": {
+    "delta": 0.001,
+    "L_delta": [
+      9.965784284662087,
+      9.965784284662087
+    ],
+    "beta_range": [
+      0.7634434434434434,
+      0.7646799999999999
+    ],
+    "gamma_interval": [
+      0.17308333546340332,
+      0.17427466944832948
+    ],
+    "kappa_interval": [
+      0.11059489056365626,
+      0.11304439509278674
+    ],
+    "gamma_minus_kappa_lo": 0.06003894037061659,
+    "K1_interval": [
+      0.12351216146376985,
+      0.12472510943634381
+    ],
+    "Theta_interval": [
+      0.07164906687908482,
+      0.07436938741988743
+    ],
+    "Phi_interval": [
+      0.45398906687908475,
+      0.4560911091416091
+    ],
+    "R_s_coeff_interval": [
+      0.08576208782778308,
+      0.09100777020537616
+    ],
+    "R_t_coeff_interval": [
+      0.10205781791996882,
+      0.10597634566191737
+    ],
+    "s_brace_interval": [
+      0.38509743735636476,
+      0.4290312129378361
+    ],
+    "t_brace_interval": [
+      0.30000891480394914,
+      0.334439657259341
+    ],
+    "corner_certified": true
+  },
+  "subdivision": {
+    "domain": "0 <= s <= c, s <= t <= 0.5, c = 0.38234",
+    "total_domain_area": 0.1180780622,
+    "boxes_evaluated": 12627,
+    "certified_area_fraction_excluding_corner": 0.9999957655132081,
+    "corner_area_fraction": 4.234486835946737e-06,
+    "outside_domain_area_counted": 0.06445814848762511,
+    "unresolved_count": 0,
+    "unresolved_area_fraction": 0.0,
+    "unresolved_boxes": [],
+    "leftover_unprocessed_count": 0,
+    "leftover_area_fraction": 0.0,
+    "min_certified_G_lower_bound_subdivision": 5.977812891529985e-08,
+    "fully_certified": true
+  },
+  "case2_fully_certified": true
+}
